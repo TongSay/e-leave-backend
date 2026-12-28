@@ -1,0 +1,24 @@
+{
+  "name": "e-leave-management",
+  "private": true,
+  "packageManager": "pnpm@10.33.0",
+  "scripts": {
+    "build": "pnpm -r --workspace-concurrency=1 build",
+    "build:ios:simulator": "pnpm --filter frontend run build:ios:simulator",
+    "build:android:simulator": "pnpm --filter frontend run build:android:simulator",
+    "dev": "pnpm -r --parallel dev",
+    "test": "pnpm -r --workspace-concurrency=1 test",
+    "seed": "pnpm --filter backend seed",
+    "e2e": "pnpm --filter frontend e2e",
+    "format": "prettier --write 'apps/*/src/**/*.{ts,vue,css}'",
+    "lint": "eslint apps/*/src && prettier --check 'apps/*/src/**/*.{ts,vue,css}'"
+  },
+  "devDependencies": {
+    "eslint": "10.17.0",
+    "eslint-plugin-vue": "10.13.0",
+    "prettier": "3.10.2",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.75.0",
+    "vue-eslint-parser": "10.5.1"
+  }
+}
